@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies.ge/Register</title>
+
+    <link rel="stylesheet" href="./styles/reset.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/register.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Movies.ge</div>
+
+    <nav class="nav">
+        <ul class="nav_ul"></ul>
+    </nav>
+
+    <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<div class="mobile_menu">
+    <ul></ul>
+</div>
+
+<main class="register_page">
+
+    <section class="register_banner">
+        <h1>Create an Account</h1>
+        <p>Join Movies.ge to save your favorite movies and more</p>
+    </section>
+
+    <section class="register_container">
+        
+        <form class="register_form">
+            
+            <div class="form_group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+
+            <div class="form_group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form_group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
+            </div>
+
+            <div class="form_group">
+                <label for="confirm_password">Confirm Password</label>
+                <input type="password" id="confirm_password" name="confirm_password" placeholder="Repeat your password" required>
+            </div>
+
+            <button type="submit" class="register_btn">Sign Up</button>
+            
+        </form>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer_content">
+        <span>This project is for educational purposes</span>
+        <span>Data provided by TMDB API</span>
+        <span>© 2026 Movies.ge</span>
+    </div>
+</footer>
+
+<script src="scripts/script.js"></script>
+</body>
+</html>
